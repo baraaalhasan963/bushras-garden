@@ -264,7 +264,7 @@ function stemMesh(stems, uniforms) {
 }
 
 export default function PhotoFlowers({ quality = 'high' }) {
-  const tex = useLoader(THREE.TextureLoader, '/garden/atlas.webp')
+  const tex = useLoader(THREE.TextureLoader, import.meta.env.BASE_URL + 'garden/atlas.webp')
   const { cards, stems } = useMemo(() => {
     tex.colorSpace = THREE.SRGBColorSpace
     tex.anisotropy = 4

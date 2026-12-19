@@ -18,7 +18,7 @@ const KINDS = [
 /** real-looking flowers by day; as the sun goes down each one turns into its glowing night twin */
 const HERO = 18   // flowers in each bouquet the camera circles
 export default function DayNightFlowers({ count = 950 + HERO * 2, from = 0.165, to = 0.305 }) {
-  const tex = useLoader(THREE.TextureLoader, '/night/daynight-atlas.png')
+  const tex = useLoader(THREE.TextureLoader, import.meta.env.BASE_URL + 'night/daynight-atlas.png')
   const mesh = useMemo(() => {
     tex.colorSpace = THREE.SRGBColorSpace
     tex.anisotropy = 8
